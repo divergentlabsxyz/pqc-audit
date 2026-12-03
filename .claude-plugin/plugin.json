@@ -1,0 +1,13 @@
+{
+  "name": "pqc-audit",
+  "description": "Audit an app, codebase, domain or server for post-quantum readiness. Finds pre-quantum (RSA, ECC, DH) uses in code, deps, keys and config; checks TLS/SSH stacks; probes endpoints for hybrid ML-KEM.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Divergent Labs",
+    "url": "https://www.tryelliot.app"
+  },
+  "homepage": "https://github.com/divergentlabsxyz/pqc-audit",
+  "repository": "https://github.com/divergentlabsxyz/pqc-audit",
+  "license": "MIT",
+  "skills": "./skills"
+}

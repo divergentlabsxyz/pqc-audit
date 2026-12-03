@@ -1,0 +1,19 @@
+{
+  "name": "pqc-audit",
+  "owner": {
+    "name": "Divergent Labs",
+    "url": "https://www.tryelliot.app"
+  },
+  "metadata": {
+    "description": "Audit apps, codebases, domains and servers for post-quantum cryptography readiness.",
+    "version": "1.0.0",
+    "repository": "https://github.com/divergentlabsxyz/pqc-audit"
+  },
+  "plugins": [
+    {
+      "name": "pqc-audit",
+      "description": "Audit an app, codebase, domain or server for post-quantum readiness. Finds pre-quantum (RSA, ECC, DH) uses in code, deps, keys and config; checks TLS/SSH stacks; probes endpoints for hybrid ML-KEM.",
+      "source": "./"
+    }
+  ]
+}
